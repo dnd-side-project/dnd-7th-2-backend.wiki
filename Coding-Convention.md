@@ -16,22 +16,22 @@
 
 > 컨트롤러 클래스 내의 메서드 명 : `도메인+접미사`
 
-- postList() : **목록 조회** 유형의 controller 메서드
-- postDetails() : **단 건 상세 조회** 유형
-- postSave() : 등록/수정/삭제 가 **동시**에 일어나는 유형
-- postAdd() : **등록만** 하는 유형
-- postModify() : **수정만** 하는 유형
-- postRemove() : **삭제만** 하는 유형
+- projectList : **목록 조회** 유형의 controller 메서드
+- projectDetails : **단 건 상세 조회** 유형
+- projectSave : 등록/수정/삭제 가 **동시**에 일어나는 유형
+- projectAdd : **등록만** 하는 유형
+- projectModify : **수정만** 하는 유형
+- projectRemove : **삭제만** 하는 유형
 
 ## Service
 
 > 서비스 클래스 내의 메서드 명 : `접두사+도메인`
 
-- getPost : 조회 유형의 service 메서드
-- addPost : 등록 유형
-- modifyPost : 변경 유형
-- removePost : 삭제 유형
-- savePost() : 등록/수정/삭제 가 동시에 일어나는 유형
+- getProject : 조회 유형의 service 메서드
+- addProject : 등록 유형
+- modifyProject : 변경 유형
+- removeProject : 삭제 유형
+- saveProject : 등록/수정/삭제 가 동시에 일어나는 유형
 
 ## Entity
 
