@@ -1,32 +1,40 @@
-<img width="1362" alt="스크린샷 2022-07-17 오후 2 16 16" src="https://user-images.githubusercontent.com/49931252/179384947-8739a65e-64f3-4e2a-80f4-d2d69bc72aec.png">
+# Architecture
 
-## Stack
+## 개발 서버
 
-### Skills
+![image](https://user-images.githubusercontent.com/49931252/179384947-8739a65e-64f3-4e2a-80f4-d2d69bc72aec.png)
+
+## 배포 서버
+
+![image](https://user-images.githubusercontent.com/49931252/186856129-12d51755-7802-4927-828a-9cd684ad2ef1.png)
+
+# Stack
+
+## Skills
 
 - JAVA 11
 - Spring Boot
 - Spring Data JPA (+Querydsl)
 - Spring Seurity (+JWT)
 
-### DB
+## DB
 
 - MySQL
 
-### Document
+## Document
 
 - Spring Rest Docs
 
-### Test
+## Test
 
 - JUnit5
 
-### Infra
+## Infra
 
 - AWS EC2
 - AWS RDS
 
-### CI/CD
+## CI/CD
 
 - Github Actions
 - AWS CodeDeploy (+S3)
