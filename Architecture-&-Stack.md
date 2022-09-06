@@ -33,6 +33,8 @@
 
 - AWS EC2
 - AWS RDS
+- AWS SES
+- AWS Route53
 
 ## CI/CD
 
